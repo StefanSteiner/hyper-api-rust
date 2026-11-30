@@ -2,6 +2,12 @@
 
 This file provides guidance to AI coding assistants working with code in this repository.
 
+**Maintainer knowledge base:** [`.claude/maintainer/README.md`](.claude/maintainer/README.md)
+indexes the maintainer's working notes: release runbook, `hyperd` pin and
+engine quirks, dev-environment gotchas, standing working rules, the agent-team
+workflow, design history and in-flight work. Read the index when starting a
+session on this branch, then load a topic file only when its topic comes up.
+
 **Subdirectory guidance:** The [`hyperdb-api-node/`](hyperdb-api-node/AGENTS.md) directory has its own `AGENTS.md` covering the Node.js/TypeScript bindings, napi-rs build system, and JS-specific patterns.
 
 **Bootstrapping `hyperd`:** Contributors obtain the `hyperd` executable by
